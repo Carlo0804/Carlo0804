@@ -1,10 +1,10 @@
-# ¡Hola! 👋 Soy Carlo
+# ¡Hola! 👋 Soy Carlo Reyes Espinoza
 
 Estudiante de octavo semestre de Ingeniería en Informática con mención en Data Science en Duoc UC. Mi enfoque abarca todo el ciclo de vida y madurez de los datos: **desde el Análisis de Negocios y Business Intelligence, pasando por la Ingeniería de Datos, hasta soluciones avanzadas de Inteligencia Artificial y Visión Computacional.**
 
 Actualmente busco mi **práctica profesional** (disponibilidad inmediata) para transformar datos en decisiones estratégicas y automatizar procesos con tecnología.
 
-## 🛠️ Tecnologías y Herramientas
+## Tecnologías y Herramientas
 
 **Análisis de Datos & Business Intelligence:**
 * Power BI, Excel Avanzado
@@ -24,7 +24,7 @@ Actualmente busco mi **práctica profesional** (disponibilidad inmediata) para t
 * FastAPI, Uvicorn, Streamlit
 * Render, Git, GitHub
 
-## 🚀 Portafolio de Proyectos (Evolución Analítica)
+## Portafolio de Proyectos (Evolución Analítica)
 
 ### 📊 1. Business Intelligence & Análisis de Datos
 * **Dashboards de Impacto:** Análisis descriptivo de **Ventas, RRHH y Marketing** utilizando Power BI y SQL, enfocados en KPIs accionables.
@@ -42,9 +42,6 @@ Actualmente busco mi **práctica profesional** (disponibilidad inmediata) para t
 * 🌾 **Visión Artificial para Agro/Ganadería:** Sistema de conteo y segmentación de granos mediante Deep Learning para optimización de inventarios agrícolas.
 * 📝 **Generación de Texto con NLP:** Implementación de redes neuronales recurrentes (LSTM/GRU) para procesamiento de lenguaje natural.
 
-## ⚡ Sobre mí
-Cuando no estoy programando, entrenando modelos, o gestionando bases de datos en Linux, me dedico al ciclismo y practico caligrafía Copperplate tradicional con plumillas de inmersión.
-
-## 📫 Contacto
+## Contacto
 * **LinkedIn:** https://www.linkedin.com/in/carlo-reyes-espinoza/
 * **Correo:** carlo.reyes.espinoza@gmail.com
