@@ -1,49 +1,50 @@
 # ¡Hola! 👋 Soy Carlo
 
-Estudiante de séptimo semestre de Ingeniería en Informática con mención en Data Science en Duoc UC. Me apasiona el ciclo de vida completo de los datos: desde la extracción y construcción de Data Warehouses, hasta el entrenamiento de modelos de Machine Learning y su despliegue en producción (MLOps). 
+Estudiante de octavo semestre de Ingeniería en Informática con mención en Data Science en Duoc UC. Mi enfoque abarca todo el ciclo de vida y madurez de los datos: **desde el Análisis de Negocios y Business Intelligence, pasando por la Ingeniería de Datos, hasta soluciones avanzadas de Inteligencia Artificial y Visión Computacional.**
 
-Actualmente me encuentro en búsqueda activa de mi **práctica profesional** para aportar valor mediante analítica avanzada, automatización y soluciones escalables.
+Actualmente busco mi **práctica profesional** (disponibilidad inmediata) para transformar datos en decisiones estratégicas y automatizar procesos con tecnología.
 
 ## 🛠️ Tecnologías y Herramientas
 
-**Lenguajes y Entornos:**
-* Python, SQL, T-SQL
-* Linux (Ubuntu Server), Bash
+**Análisis de Datos & Business Intelligence:**
+* Power BI, Excel Avanzado
+* Análisis de RRHH, Marketing y Ventas (Storytelling)
 
-**Data Science & Machine Learning:**
-* Pandas, NumPy, Scikit-Learn
-* PyTorch, TensorFlow
-* Metodología CRISP-DM
-
-**Ingeniería de Datos & MLOps (End-to-End):**
-* Docker, FastAPI, Uvicorn
+**Ingeniería de Datos & Arquitectura:**
 * Microsoft SQL Server, SSIS (Integration Services)
-* Git, GitHub, Render
+* SQL, T-SQL, Extracción y modelado (Esquemas Estrella)
+* Linux (Ubuntu Server), Docker, Bash
 
-**Visualización y Análisis:**
-* Power BI, Streamlit
-* Excel Avanzado
+**Inteligencia Artificial & Machine Learning:**
+* **Visión Computacional:** OpenCV, Procesamiento de imágenes.
+* **Deep Learning & NLP:** PyTorch, TensorFlow, Keras (Redes LSTM/GRU).
+* **Machine Learning Clásico:** Pandas, NumPy, Scikit-Learn, XGBoost.
 
-## 🚀 Proyectos Destacados (Portafolio)
+**Despliegue & MLOps:**
+* FastAPI, Uvicorn, Streamlit
+* Render, Git, GitHub
 
-**En Producción:**
-* 📉 **API Predictiva de Customer Churn:** Microservicio ML end-to-end desplegado con FastAPI y Docker en Render, conectado a una interfaz interactiva en Streamlit.
-* 🗄️ **Data Warehouse & ETL Corporativo:** Arquitectura de datos implementada en SQL Server (Esquema Estrella) con flujos de integración desarrollados en SSIS (Visual Studio) a partir de respaldos `.bak`.
+## 🚀 Portafolio de Proyectos (Evolución Analítica)
 
-**Académicos (Repositorios en actualización):**
-* 🔥 **Big Data:** Sistema para análisis de incendios forestales e infraestructura crítica.
-* 🤖 **Machine Learning:** Modelos de clasificación y evaluación de regresiones (Vehicle Dataset).
-* 🧠 **Deep Learning:** Generación automática de texto mediante redes neuronales LSTM y GRU.
-* 📊 **Data Mining:** Análisis de datos de Starcraft y aplicación de segmentación RFM con reglas de asociación Apriori.
+### 📊 1. Business Intelligence & Análisis de Datos
+* **Dashboards de Impacto:** Análisis descriptivo de **Ventas, RRHH y Marketing** utilizando Power BI y SQL, enfocados en KPIs accionables.
+* **Storytelling de Mercado:** Análisis Exploratorio de Datos (EDA) aplicado a datasets chilenos para identificar brechas y tendencias socioeconómicas.
+* **Data Mining en Marketing:** Segmentación de clientes (RFM) y reglas de asociación (Apriori) para estrategias de cross-selling.
 
-## 🌱 Actualmente estoy:
-* Buscando mi práctica profesional (Disponibilidad: Inmediata).
-* Desarrollando proyectos "Must-Have" para mi portafolio (Storytelling con datos chilenos, NLP, Forecasting).
-* Perfeccionando arquitecturas híbridas de Data Science y Data Engineering.
+### 🗄️ 2. Data Engineering
+* **Data Warehouse & ETL Corporativo:** Arquitectura end-to-end implementada en SQL Server con flujos de integración desarrollados en SSIS (Visual Studio) desde sistemas transaccionales legacy (`.bak`).
+
+### 🧠 3. Machine Learning & MLOps (En Producción)
+* 📉 **API Predictiva de Customer Churn:** Microservicio de ML desplegado con FastAPI y Docker, conectado a una interfaz en Streamlit para la retención predictiva de clientes.
+
+### 👁️ 4. Inteligencia Artificial & Visión Computacional
+* 🚢 **Detección en Entornos Marítimos:** Modelo de Visión Computacional para identificación y clasificación en escenarios navales.
+* 🌾 **Visión Artificial para Agro/Ganadería:** Sistema de conteo y segmentación de granos mediante Deep Learning para optimización de inventarios agrícolas.
+* 📝 **Generación de Texto con NLP:** Implementación de redes neuronales recurrentes (LSTM/GRU) para procesamiento de lenguaje natural.
 
 ## ⚡ Sobre mí
-Cuando no estoy programando, entrenando modelos o gestionando servidores en Linux, me dedico al ciclismo y practico caligrafía Copperplate tradicional.
+Cuando no estoy programando, entrenando modelos, o gestionando bases de datos en Linux, me dedico al ciclismo y practico caligrafía Copperplate tradicional con plumillas de inmersión.
 
 ## 📫 Contacto
-* **LinkedIn:** [https://www.linkedin.com/in/carlo-reyes-espinoza/]
-* **Correo:** [carlo.reyes.espinoza@gmail.com]
+* **LinkedIn:** https://www.linkedin.com/in/carlo-reyes-espinoza/
+* **Correo:** carlo.reyes.espinoza@gmail.com
